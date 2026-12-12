@@ -1,3 +1,4 @@
+🇹🇷 **Türkçe** | 🇬🇧 [English](README.en.md)
 ### Selam, ben Yağız (`yagzstudio`) 👋
 
 **C++17 / Saf Win32 API** ile harici bağımlılığı olmayan yerel Windows araçları ve **Node.js / Socket.io** ile gerçek zamanlı yerel ağ (LAN) uygulamaları geliştiriyorum.
