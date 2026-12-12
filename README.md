@@ -1,6 +1,6 @@
 <div align="center">
 
-# Selam, ben Yağız 👋
+# Selam, ben yagız
 
 **C++17 / Win32** ile sıfır bağımlılıklı Windows araçları, **Node.js / Socket.io** ile yerel ağ uygulamaları geliştiriyorum.
 
