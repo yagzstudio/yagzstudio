@@ -1,16 +1,14 @@
-## Hi there 👋
+### Selam, ben Yağız (`yagzstudio`) 👋
 
-<!--
-**yagzstudio/yagzstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**C++17 / Saf Win32 API** ile harici bağımlılığı olmayan yerel Windows araçları ve **Node.js / Socket.io** ile gerçek zamanlı yerel ağ (LAN) uygulamaları geliştiriyorum.
 
-Here are some ideas to get you started:
+#### 🚀 Öne Çıkan Projeler
+- **[aegis](https://github.com/yagzstudio/aegis)** — Windows'ta istenmeyen uzaktan erişim ve izleme ajanlarına karşı donanım tetikleyicili (DDC/CI) koruma aracı *(C++17 / Win32)*
+- **[jsu-vox](https://github.com/yagzstudio/jsu-vox)** — Aynı ağdaki Windows bilgisayarlar için tarayıcı tabanlı soundboard ve anons paneli *(C++17 / httplib / miniaudio)*
+- **[HyperUpscale](https://github.com/yagzstudio/HyperUpscale)** — Harici bağımlılıksız, 9 yeniden örnekleme çekirdekli yüksek kaliteli görsel büyütme aracı *(C++17 / Win32)*
+- **[lan-discord](https://github.com/yagzstudio/lan-discord)** — Yerel ağda çalışan, ses/metin kanallı ve ekran paylaşımlı Discord alternatifi *(Node.js / Socket.io / SQLite)*
+- **[kolaysabillan](https://github.com/yagzstudio/kolaysabillan)** — LAN üzerinde oynanan çok odalı çizim ve tahmin oyunu *(Express / Socket.io)*
+- **[yagzshoes](https://github.com/yagzstudio/yagzshoes)** — Ayakkabı mağazaları için kurumsal POS ve stok yönetim sistemi *(Node.js / SQLite / JWT)*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Odaklandığım Teknolojiler
+`C++17` · `Win32 API` · `Node.js` · `Express` · `Socket.io` · `SQLite` · `HTML5 Canvas` · `Vanilla JS`
