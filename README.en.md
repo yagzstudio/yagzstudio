@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yağız 👋
+# Hi, I'm yagız
 
 I build zero-dependency Windows tools in **C++17 / Win32** and real-time local network apps with **Node.js / Socket.io**.
 
